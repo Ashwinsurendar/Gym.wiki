@@ -5,3 +5,7 @@ Diff pushups
 https://www.youtube.com/watch?v=6HxtxoXRFG0
 The Eight Minute At Home Abs Workout
 https://www.youtube.com/watch?v=nXxsfMyz7So
+6 Athletic Core Exercises for Abs and Obliques
+https://www.youtube.com/watch?v=RF1nvvORV0k
+3 Minute Standing Ab Workout 
+https://www.youtube.com/watch?v=oQ--HZDG2ew
