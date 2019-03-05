@@ -9,3 +9,5 @@ https://www.youtube.com/watch?v=nXxsfMyz7So
 https://www.youtube.com/watch?v=RF1nvvORV0k
 3 Minute Standing Ab Workout 
 https://www.youtube.com/watch?v=oQ--HZDG2ew
+3 Minute Perfect Plank Workout
+https://www.youtube.com/watch?v=ynUw0YsrmSg
